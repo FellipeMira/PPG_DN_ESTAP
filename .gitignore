@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data files (large datasets)
+*.tif
+*.tiff
+*.hdf
+*.nc
+*.zip
+*.tar.gz
+
+# Model files (can be large)
+modelos/*.joblib
+modelos/*.pkl
+*.h5
+*.hdf5
+
+# Outputs
+predicoes_espaciais/*.tif
+visualizacoes/*.png
+visualizacoes/mapas/*.png
+analise_espacial/mapas/*.png
+analise_espacial/estatisticas/*.csv
+analise_espacial/tabelas/*.csv
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*_backup.py
+
+# Keep directory structure but ignore contents
+metricas/*
+!metricas/.gitkeep
+dataset/*
+!dataset/.gitkeep
+!dataset/README.md
+
+# Keep index files
+!modelos/indice_modelos_*.json

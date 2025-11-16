@@ -1,0 +1,23 @@
+[
+  {
+    "nome": "Gradient_Boosting",
+    "rank": 1,
+    "joblib_path": "/home/mira/Desktop/ESTAP/modelos/modelo_Gradient_Boosting_20251030_181241.joblib",
+    "pickle_path": "/home/mira/Desktop/ESTAP/modelos/modelo_Gradient_Boosting_20251030_181241.pkl",
+    "f1_score": 0.9840388619014573
+  },
+  {
+    "nome": "Extra_Trees",
+    "rank": 2,
+    "joblib_path": "/home/mira/Desktop/ESTAP/modelos/modelo_Extra_Trees_20251030_181241.joblib",
+    "pickle_path": "/home/mira/Desktop/ESTAP/modelos/modelo_Extra_Trees_20251030_181241.pkl",
+    "f1_score": 0.9839944328462074
+  },
+  {
+    "nome": "Random_Forest",
+    "rank": 3,
+    "joblib_path": "/home/mira/Desktop/ESTAP/modelos/modelo_Random_Forest_20251030_181241.joblib",
+    "pickle_path": "/home/mira/Desktop/ESTAP/modelos/modelo_Random_Forest_20251030_181241.pkl",
+    "f1_score": 0.9812108559498957
+  }
+]
